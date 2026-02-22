@@ -1,0 +1,21 @@
+# env
+.env
+.env.*
+*.env
+
+# data
+data/
+*.db
+
+# logs
+*.log
+logs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# misc
+.DS_Store
